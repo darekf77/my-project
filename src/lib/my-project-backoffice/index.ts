@@ -1,0 +1,1 @@
+export * from './my-project-backoffice.component'; // @browser

@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Language: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.html:10
+msgctxt "header-taon-admin"
+msgid "Hello [[ username ]]"
+msgstr ""
+
+#: src/app.html:15
+msgid "Please login to use Taon Admin"
+msgstr ""
+
+#: src/app.html:66
+msgid "Copyright"
+msgstr ""
