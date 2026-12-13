@@ -48,8 +48,10 @@
       "envName": "cloudflare",
       "envNumber": 1,
       "releaseType": "manual-cloudflare",
-      "taskName": "cloudflare:prod"
+      "taskName": "cloudflare:prod",
+      "workerName": "yc-demo-17244"
     }
   ],
-  "appId": "com.domain.example.my-project"
+  "appId": "com.domain.example.my-project",
+  "cloudFlareAccountSubdomain": "darekf77"
 }

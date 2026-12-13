@@ -25,12 +25,12 @@ const env: Partial<EnvOptions> = {
     /**
      * @default darekf77@gmail.com
      */
-    superUsers: () => 'darekf77@gmail.com',
+    superUsers: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:wHFFHZu/r88BW09Qz59TUg==:Lz3gc7jcb/W+26/e:M6MIi0lF6G01ZpGbgmnvGCPXqpgAtSBfDbaMdfAt+rayzg==$$$TAON_ENCRYPTED_END$$$`,
     /**
      * @default darekf77@gmail.com
      */
-    alwaysAdministrators: () => 'darekf77@gmail.com',
-    googleSecret: () => '',
+    alwaysAdministrators: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:QltXJ8xkiuHFUDajkifxog==:9HP82Wbwvux7EdkJ:hvbAFKRBWOMV6V+HYvAAd0UIQMRwH78w1pjqjEv1BeOXQA==$$$TAON_ENCRYPTED_END$$$`,
+    googleSecret: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:A1hm4uHGi2Mn2fJMUl8wAw==:7zf2vLshiUVFAatK:jv27MELkzo20mGhsHdVsbg==$$$TAON_ENCRYPTED_END$$$`,
     /**
      * @default 'please-paste-here-cloudflare-google-client-id'
      */
@@ -39,13 +39,13 @@ const env: Partial<EnvOptions> = {
     /**
      * @default EXAMPLE_ACCESS_TOKEN_SECRET
      */
-    ACCESS_TOKEN_SECRET: () => 'EXAMPLE_ACCESS_TOKEN_SECRET',
+    ACCESS_TOKEN_SECRET: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:pYo/8xzJViHNFN/S/MFgaA==:iI6TBXNSK6zwqcOU:sYXAuT0cCPEkzg4crcpflDQiLVOyZrShzT7M7IK9TAQxLeCs2hw4iMpWow==$$$TAON_ENCRYPTED_END$$$`,
     /**
      * @default REFRESH_ACCESS_TOKEN_SECRET
      */
-    REFRESH_TOKEN_SECRET: () => 'REFRESH_ACCESS_TOKEN_SECRET',
-    STRIPE_SECRET_KEY: () => '',
-    STRIPE_WEBHOOK_KEY: () => '',
+    REFRESH_TOKEN_SECRET: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:zvteAbABbS+0Dqwp8Dg6Iw==:31OtrepIOV+1WMGm:8N3QWS/ym7IiR1ASCnte6+j7n8Rkz3L+o/cNHMb42oj4fxThHWHkodJVGQ==$$$TAON_ENCRYPTED_END$$$`,
+    STRIPE_SECRET_KEY: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:lrzqLA75prCB7WGJDAgPFg==:aqPbBuoGke8ooJSD:E/meMfeicjd0eZg0JTteiQ==$$$TAON_ENCRYPTED_END$$$`,
+    STRIPE_WEBHOOK_KEY: () => `$$$TAON_ENCRYPTED_START$$$v1:60000:cihqdAbMGuMmXxZUljb0rA==:y1UKJDI/xVPHSR+c:NYNVEIU1FqGYAk49PncHpA==$$$TAON_ENCRYPTED_END$$$`,
   },
   loading: {
     preAngularBootstrap: {
