@@ -264,9 +264,7 @@ export const MyProjectClientRoutes: Routes = [
       },
     ],
     loadChildren: () =>
-      import('my-project/src').then(
-        m => m.MyProjectBackofficeRoutes,
-      ),
+      import('my-project/src').then(m => m.MyProjectBackofficeRoutes),
   },
 ];
 //#endregion

@@ -6,7 +6,7 @@
 export * from './build-info._auto-generated_'; 
 export * from './my-organization-proj'; 
 export * from './start-cli'; 
-export * from './taon-baseline/taon-baseline.abstract.context'; 
-export * from './taon-baseline-backoffice/taon-baseline-backoffice.component'; // @browser
-export * from './taon-baseline-backoffice/taon-baseline-backoffice.models'; 
-export * from './taon-baseline-backoffice/taon-baseline-backoffice.routes'; // @browser
+export * from './my-project/my-project.abstract.context'; 
+export * from './my-project-backoffice/my-project-backoffice.component'; // @browser
+export * from './my-project-backoffice/my-project-backoffice.models'; 
+export * from './my-project-backoffice/my-project-backoffice.routes'; // @browser

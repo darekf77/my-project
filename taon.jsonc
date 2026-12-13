@@ -3,7 +3,8 @@
   "packageJsonOverride": {
     "author": "Dfilipiak",
     "description": "Description for my-project. Hello world!",
-    "private": true
+    "private": true,
+    "scripts": {}
   },
   "version": "v21",
   "shouldGenerateAutogenIndexFile": true,
@@ -49,5 +50,6 @@
       "releaseType": "manual-cloudflare",
       "taskName": "cloudflare:prod"
     }
-  ]
+  ],
+  "appId": "com.domain.example.my-project"
 }
